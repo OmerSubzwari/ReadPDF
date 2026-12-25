@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An open book with a bookmark, in ScanPDF's colours. Everything stays inside the middle 66 units. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#F6F3EA" android:pathData="M54,42 C49,37 41,36 32,37 V70 C41,69 49,70 54,74 Z" />
+    <path android:fillColor="#D8D2C2" android:pathData="M54,42 C59,37 67,36 76,37 V70 C67,69 59,70 54,74 Z" />
+    <path
+        android:pathData="M37,45 C41,44.7 45,45.3 49,47 M37,52 C41,51.7 45,52.3 49,54 M37,59 C41,58.7 45,59.3 49,61"
+        android:strokeWidth="2.2"
+        android:strokeColor="#9DB8B3"
+        android:strokeLineCap="round" />
+    <path android:fillColor="#F4B740" android:pathData="M63,37.6 L70,36.9 V54 L66.5,50.5 L63,54.5 Z" />
+</vector>

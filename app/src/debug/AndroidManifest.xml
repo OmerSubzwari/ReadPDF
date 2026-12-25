@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Broken engines, for EngineFailureTest only -->
+        <service android:name=".engine.NeverStartsService" android:exported="false" android:process=":neverstarts" />
+        <service android:name=".engine.CrashesService" android:exported="false" android:process=":crashes" />
+        <service android:name=".engine.FailsService" android:exported="false" android:process=":fails" />
+        <service android:name=".engine.NeverAnswersService" android:exported="false" android:process=":neveranswers" />
+        <!-- Acts like another app that hands us files -->
+        <provider android:name=".TestProvider" android:authorities="com.personal.readpdf.testprovider" android:exported="true" />
+        <!-- A storage app; also usable by hand in Android's file picker, as "Test files" -->
+        <provider
+            android:name=".TestDocuments"
+            android:authorities="com.personal.readpdf.testdocuments"
+            android:exported="true"
+            android:grantUriPermissions="true"
+            android:permission="android.permission.MANAGE_DOCUMENTS">
+            <intent-filter>
+                <action android:name="android.content.action.DOCUMENTS_PROVIDER" />
+            </intent-filter>
+        </provider>
+    </application>
+</manifest>

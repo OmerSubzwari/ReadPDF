@@ -1,0 +1,17 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+*.iml
+captures/
+.cxx/
+*.zip
+keystore.properties
+*.jks
+tools/.venv/
+testfiles/
+results/
+prototype/
+__pycache__/
+.playwright-mcp/

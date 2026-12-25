@@ -1,0 +1,4 @@
+<!-- Only this folder can be shared with other apps. -->
+<paths>
+    <cache-path name="pdf" path="shared/" />
+</paths>
